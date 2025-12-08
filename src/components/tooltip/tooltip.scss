@@ -1,4 +1,4 @@
-@import '../../mixins/tooltips.scss';
+@use '../../mixins/tooltips' as *;
 
 $type-list : 'success', 'error';
 

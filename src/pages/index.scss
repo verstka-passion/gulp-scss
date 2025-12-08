@@ -1,8 +1,7 @@
-@import '../components/list/list';
-@import '../components/card/card';
-@import '../components/content-section/content-section';
-@import '../components/tooltip/tooltip';
-
+@use "../components/list/list";
+@use "../components/card/card";
+@use "../components/content-section/content-section";
+@use "../components/tooltip/tooltip";
 
 .content-section {
   &_bg_blue {

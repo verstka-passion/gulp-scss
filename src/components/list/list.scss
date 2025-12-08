@@ -1,4 +1,4 @@
-@import '../../extends/jusify';
+@use '../../extends/jusify' as *;
 
 .list {
   @extend %space-between-section;
