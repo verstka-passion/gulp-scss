@@ -1,7 +1,7 @@
-@import '../../mixins/content-sections';
+@use "../../mixins/centered-content-container" as *;
 
 .content-section {
   &_type_centered {
-    @include centered-section(100vh, 100%);
+    @include centered-content-container(100vh, 100%);
   }
 }

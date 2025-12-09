@@ -26,7 +26,7 @@ function layoutsScss() {
       cssnano()
   ];
   return gulp.src('src/layouts/**/*.scss')
-        .pipe(sass())
+        .pipe(sass().on('error', sass.logError))
         .pipe(concat('bundle.css'))
         .pipe(postcss(plugins))
         .pipe(gulp.dest('dist/'))
@@ -40,7 +40,7 @@ function pagesScss() {
       cssnano()
   ];
   return gulp.src('src/pages/**/*.scss')
-        .pipe(sass())
+        .pipe(sass().on('error', sass.logError))
         .pipe(postcss(plugins))
         .pipe(gulp.dest('dist/'))
         .pipe(browserSync.reload({stream: true}));
